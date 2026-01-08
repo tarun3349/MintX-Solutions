@@ -257,6 +257,15 @@
 
 .product-flow {
   width: 100%;
+  padding: 50px 40px;
+  border: 2px solid var(--glass-border);
+  border-radius: 12px;
+  background: var(--glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: visible;
 }
 
 .flow-title {
@@ -274,6 +283,15 @@
   align-items: center;
   max-width: 600px;
   margin: 0 auto;
+  padding: 40px 30px;
+  border: 2px solid var(--glass-border);
+  border-radius: 12px;
+  background: rgba(37, 212, 168, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  overflow: visible;
 }
 
 .flow-step {
@@ -336,6 +354,14 @@
 
   .product-card {
     padding: 25px 15px;
+  }
+
+  .product-flow {
+    padding: 30px 20px;
+  }
+
+  .flow-steps {
+    padding: 30px 20px;
   }
 
   .product-logo {
@@ -401,6 +427,14 @@
 
   .product-card {
     padding: 30px 20px;
+  }
+
+  .product-flow {
+    padding: 35px 25px;
+  }
+
+  .flow-steps {
+    padding: 35px 25px;
   }
 
   .product-logo {

@@ -1,0 +1,7 @@
+# Netlify redirects file
+# Redirect all routes to index.html for SPA routing
+/*    /index.html   200
+
+# Specific redirects
+/home    /    301
+/index   /    301

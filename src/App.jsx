@@ -8,10 +8,12 @@ import AboutUs from './sections/AboutUs'
 import ContactUs from './sections/ContactUs'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
+import LogoLoader from './components/LogoLoader'
 import './App.css'
 
 function App() {
   const [activeSection, setActiveSection] = useState('home')
+  const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
     let ticking = false
@@ -43,17 +45,20 @@ function App() {
 
   return (
     <div className="App">
-      <Navbar activeSection={activeSection} />
-      <main className="main-content">
-        <Hero />
-        <Products />
-        <Services />
-        <Testimonials />
-        <AboutUs />
-        <ContactUs />
-      </main>
-      <Footer />
-      <WhatsAppButton />
+      <LogoLoader onComplete={() => setIsLoading(false)} />
+      <div style={{ opacity: isLoading ? 0 : 1, transition: 'opacity 0.3s ease' }}>
+        <Navbar activeSection={activeSection} />
+        <main className="main-content">
+          <Hero />
+          <Products />
+          <Services />
+          <Testimonials />
+          <AboutUs />
+          <ContactUs />
+        </main>
+        <Footer />
+        <WhatsAppButton />
+      </div>
     </div>
   )
 }

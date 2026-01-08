@@ -1,19 +1,53 @@
+# Robots.txt for MintX Solutions
 # Allow all search engines and crawlers to access all content
+
+# Default rules for all crawlers
 User-agent: *
 Allow: /
+Allow: /index.html
+Allow: /sitemap.xml
+Allow: /robots.txt
+Allow: /*.css
+Allow: /*.js
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.webp
+Allow: /*.pdf
+Allow: /assets/
+Allow: /images/
+Allow: /public/
+Crawl-delay: 0
 
-# Allow all common search engines
+# Disallow admin or private areas (if any)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Specific rules for Google crawlers
 User-agent: Googlebot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Googlebot-Image
 Allow: /
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.webp
+Allow: /*.svg
+Crawl-delay: 0
 
 User-agent: Googlebot-Mobile
 Allow: /
+Crawl-delay: 0
 
+# Specific rules for other major search engines
 User-agent: Bingbot
 Allow: /
+Crawl-delay: 0
 
 User-agent: Slurp
 Allow: /
@@ -39,22 +73,5 @@ Allow: /
 User-agent: ia_archiver
 Allow: /
 
-# Allow all paths and resources
-Allow: /images/
-Allow: /assets/
-Allow: /public/
-Allow: /*.css
-Allow: /*.js
-Allow: /*.png
-Allow: /*.jpg
-Allow: /*.jpeg
-Allow: /*.gif
-Allow: /*.svg
-Allow: /*.webp
-Allow: /*.pdf
-
 # Sitemap location
 Sitemap: https://www.mintxsolutions.site/sitemap.xml
-
-# Crawl delay (optional - set to 0 for fastest crawling)
-Crawl-delay: 0

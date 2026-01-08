@@ -43,10 +43,24 @@ const Footer = () => {
             <div className="footer-right">
               <div className="footer-locations">
                 <p className="footer-location-label">Our Branches</p>
-                <p className="footer-location-text">
-                  <span className="location-icon">📍</span>
-                  <span>Coimbatore, Pollachi, Salem, Dharapuram</span>
-                </p>
+                <div className="footer-location-list">
+                  <div className="footer-location-item">
+                    <span className="location-icon">📍</span>
+                    <span>Coimbatore</span>
+                  </div>
+                  <div className="footer-location-item">
+                    <span className="location-icon">📍</span>
+                    <span>Pollachi</span>
+                  </div>
+                  <div className="footer-location-item">
+                    <span className="location-icon">📍</span>
+                    <span>Salem</span>
+                  </div>
+                  <div className="footer-location-item">
+                    <span className="location-icon">📍</span>
+                    <span>Dharapuram</span>
+                  </div>
+                </div>
               </div>
             </div>
           </div>

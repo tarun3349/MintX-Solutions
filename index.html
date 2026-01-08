@@ -12,17 +12,48 @@
     <!-- For Google Search Results and PWA -->
     <link rel="icon" type="image/png" sizes="192x192" href="/logo2.png" />
     <link rel="icon" type="image/png" sizes="512x512" href="/logo2.png" />
+    <!-- Web App Manifest -->
+    <link rel="manifest" href="/manifest.json" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    
+    <!-- Performance Optimization - Preconnect and DNS Prefetch -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+    <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+    
+    <!-- Canonical URL - Fixes duplicate content issue -->
+    <link rel="canonical" href="https://www.mintxsolutions.site/" />
     
     <!-- SEO Meta Tags -->
-    <meta name="title" content="MintX Solution | Web, App & Digital Solutions Company" />
+    <meta name="title" content="MintX Solutions | Web, App & Digital Solutions Company" />
     <meta name="description" content="MintX Solutions provides cutting-edge web development, e-commerce solutions, mobile app development, and digital marketing services. Building digital experiences that grow businesses." />
     <meta name="keywords" content="web development company in Coimbatore, website design company in Coimbatore, software company in Coimbatore, IT services in Coimbatore, e-commerce website development in Coimbatore, mobile app development company in Coimbatore, SEO services in Coimbatore, digital marketing company in Coimbatore, web development company in Pollachi, website design company in Pollachi, software services in Pollachi, IT company in Pollachi, e-commerce website development in Pollachi, mobile app developers in Pollachi, SEO services in Pollachi, digital marketing services in Pollachi, web development company in Salem, website design company in Salem, software company in Salem, IT services in Salem, e-commerce website development in Salem, mobile app development company in Salem, SEO services in Salem, digital marketing agency in Salem">
     <meta name="author" content="MintX Solutions" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    
+    <!-- Language and Region -->
+    <meta http-equiv="content-language" content="en-IN" />
+    <meta name="geo.region" content="IN-TN" />
+    <meta name="geo.placename" content="Coimbatore" />
+    <meta name="geo.position" content="11.0168;76.9558" />
+    <meta name="ICBM" content="11.0168, 76.9558" />
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="theme-color" content="#000000" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    
+    <!-- Verification Tags (Add your verification codes when available) -->
+    <!-- <meta name="google-site-verification" content="YOUR_GOOGLE_VERIFICATION_CODE" /> -->
+    <!-- <meta name="msvalidate.01" content="YOUR_BING_VERIFICATION_CODE" /> -->
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -43,6 +74,196 @@
     <meta property="twitter:image:alt" content="MintX Solutions Logo" />
     
     <title>MintX Solutions | Web, App & Digital Solutions Company</title>
+    
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "MintX Solutions",
+      "alternateName": "MintX Solution",
+      "url": "https://www.mintxsolutions.site",
+      "logo": "https://www.mintxsolutions.site/logo1.png",
+      "description": "MintX Solutions provides cutting-edge web development, e-commerce solutions, mobile app development, and digital marketing services.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Coimbatore",
+        "addressRegion": "Tamil Nadu",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Service",
+        "areaServed": ["IN"],
+        "availableLanguage": ["en", "ta"]
+      },
+      "sameAs": [
+        "https://www.facebook.com/mintxsolutions",
+        "https://www.linkedin.com/company/mintxsolutions",
+        "https://www.instagram.com/mintxsolutions",
+        "https://twitter.com/mintxsolutions"
+      ],
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Coimbatore"
+        },
+        {
+          "@type": "City",
+          "name": "Pollachi"
+        },
+        {
+          "@type": "City",
+          "name": "Salem"
+        }
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Digital Solutions",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Development",
+              "description": "Custom web development services"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile App Development",
+              "description": "iOS and Android app development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "E-commerce Solutions",
+              "description": "E-commerce website development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Marketing",
+              "description": "SEO and digital marketing services"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "MintX Solutions",
+      "url": "https://www.mintxsolutions.site",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.mintxsolutions.site/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "MintX Solutions",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.mintxsolutions.site/logo1.png"
+        }
+      }
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.mintxsolutions.site/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Products",
+          "item": "https://www.mintxsolutions.site/#products"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Services",
+          "item": "https://www.mintxsolutions.site/#services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "About Us",
+          "item": "https://www.mintxsolutions.site/#about"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Contact",
+          "item": "https://www.mintxsolutions.site/#contact"
+        }
+      ]
+    }
+    </script>
+    
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "MintX Solutions",
+      "image": "https://www.mintxsolutions.site/logo1.png",
+      "@id": "https://www.mintxsolutions.site",
+      "url": "https://www.mintxsolutions.site",
+      "telephone": "+91-XXXXXXXXXX",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "",
+        "addressLocality": "Coimbatore",
+        "addressRegion": "Tamil Nadu",
+        "postalCode": "",
+        "addressCountry": "IN"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 11.0168,
+        "longitude": 76.9558
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/mintxsolutions",
+        "https://www.linkedin.com/company/mintxsolutions"
+      ]
+    }
+    </script>
   </head>
   <body>
     <div id="root"></div>
